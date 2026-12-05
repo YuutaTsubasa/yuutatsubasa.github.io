@@ -1,0 +1,16 @@
+{
+  "vol": 950,
+  "card": "hud",
+  "types": [
+    "game"
+  ],
+  "title": "索尼克賽車 交叉世界",
+  "sub": "Sonic Racing CrossWorlds",
+  "ep": 76,
+  "date": "2026.12.05",
+  "weekday": "SAT",
+  "time": "23:30",
+  "frameSrc": "assets/950.webp",
+  "heroSrc": "assets/vtuber-h04-b01-1.webp",
+  "vtuberLogoSrc": "assets/vtuber-logo.png"
+}
