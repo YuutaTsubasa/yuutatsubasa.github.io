@@ -1,0 +1,16 @@
+{
+  "vol": 951,
+  "card": "hud",
+  "types": [
+    "game"
+  ],
+  "title": "彩地雷",
+  "sub": "Color Sweeper",
+  "ep": 2,
+  "date": "2026.12.07",
+  "weekday": "MON",
+  "time": "23:00",
+  "frameSrc": "assets/951.webp",
+  "heroSrc": "assets/vtuber-h04-b01-1.webp",
+  "vtuberLogoSrc": "assets/vtuber-logo.png"
+}

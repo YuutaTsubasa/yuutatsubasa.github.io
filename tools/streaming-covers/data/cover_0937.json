@@ -4,7 +4,8 @@
     {
       "level": "main",
       "title": "彩地雷",
-      "sub": "ColorSweeper"
+      "sub": "ColorSweeper",
+      "episode": 1
     }
   ],
   "categories": "game",
