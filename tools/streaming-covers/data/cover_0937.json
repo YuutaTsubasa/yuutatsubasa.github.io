@@ -1,22 +1,16 @@
 {
   "vol": 937,
-  "themes": [
-    {
-      "level": "main",
-      "title": "彩地雷",
-      "sub": "ColorSweeper",
-      "episode": 1
-    }
+  "card": "hud",
+  "types": [
+    "game"
   ],
-  "categories": "game",
-  "artist": "たつあき(龍翠) @equal_aq",
-  "streamTime": "2026.09.29 · 23:30",
-  "logoSrc": "assets/game_colorsweeper_logo.webp",
-  "theme": "azure",
-  "mode": "light",
-  "heroSrc": "assets/vtuber4.0-0.webp",
-  "bgSrc": "assets/937.webp",
-  "bgEffect": "",
-  "vtuberLogoSrc": "assets/vtuber-logo.png",
-  "card": "d"
+  "title": "彩地雷",
+  "sub": "Color Sweeper",
+  "ep": 1,
+  "date": "2026.09.29",
+  "weekday": "TUE",
+  "time": "23:30",
+  "frameSrc": "assets/937.webp",
+  "heroSrc": "assets/vtuber-h04-b01-1.webp",
+  "vtuberLogoSrc": "assets/vtuber-logo.png"
 }
