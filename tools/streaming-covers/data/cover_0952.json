@@ -1,0 +1,16 @@
+{
+  "vol": 952,
+  "card": "hud",
+  "types": [
+    "code"
+  ],
+  "title": "動手做作業系統 BlueBolt OS",
+  "sub": "排程器：好幾件事一起跑",
+  "ep": 5,
+  "date": "2026.12.08",
+  "weekday": "TUE",
+  "time": "23:30",
+  "frameSrc": "assets/952.webp",
+  "heroSrc": "assets/vtuber-h04-b01-1.webp",
+  "vtuberLogoSrc": "assets/vtuber-logo.png"
+}
