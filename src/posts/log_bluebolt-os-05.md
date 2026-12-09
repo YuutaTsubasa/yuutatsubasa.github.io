@@ -142,6 +142,7 @@ A 是**自己呼叫** `bluebolt_switch` 的，編譯器知道這裡有一次函�
 ```
         格子          誰會拿走
 高位址  ┌─────────┐ ← top：這塊記憶體的結尾
+[8-11]  │ 0       │   沒有人拿（留給 task 函式的 shadow space）
   [7]   │ 0       │   沒有人拿（假的返回位址）
   [6]   │ entry   │   ret → 跳進 task 的函式
   [5]   │ 0       │   pop rbp
@@ -204,7 +205,7 @@ pub fn init() {
 pub fn spawn(name: &'static str, entry: fn() -> !) {
     let mut stack = vec![0u8; STACK_SIZE].into_boxed_slice();
     let top = (stack.as_mut_ptr() as u64 + STACK_SIZE as u64) & !0xF;
-    let rsp = top - 8 * 8;
+    let rsp = top - 12 * 8;
     unsafe {
         let slots = rsp as *mut u64;
         for i in 0..6 {
@@ -219,8 +220,18 @@ pub fn spawn(name: &'static str, entry: fn() -> !) {
 
 - **`init`**：把「現在正在跑的這段程式」登記成第 0 個 task。`main` 已經在跑了，有自己的堆疊，所以不用準備。`rsp` 先填 0，第一次從 `main` 切走時，`bluebolt_switch` 會寫進真正的值。
 - **`entry: fn() -> !`**：型別規定 task 的函式不能 return。
-- **`top - 8 * 8`**：8 格，每格 8 bytes。`slots.add(i)` 就是上圖的第 `i` 格：[0]～[5] 是 6 個暫存器，[6] 是 `ret` 要跳去的地方，[7] 是假的返回位址。
+- **`top - 12 * 8`**：12 格，每格 8 bytes。`slots.add(i)` 就是上圖的第 `i` 格：[0]～[5] 是 6 個暫存器，[6] 是 `ret` 要跳去的地方，[7] 是假的返回位址，[8]～[11] 是 shadow space（見下面）。整塊堆疊本來就是 0，[8]～[11] 不用另外寫。
 - 最後一行 `push` 放在 `unsafe` 區塊裡面或外面都可以，它本身不需要 `unsafe`。
+
+### 直播後的修正：shadow space
+
+直播時寫的是 `top - 8 * 8`，跑起來也正常，但其實少留了 4 格。
+
+`bluebolt_switch` 是我們指定用 `sysv64`，可是 task 的函式（`spinner_task` 這些）是普通的 Rust 函式，在 `x86_64-unknown-uefi` 上用的是**微軟的呼叫慣例（Win64）**。Win64 規定：呼叫函式的人要在返回位址**上面**多留 32 bytes（4 格）的 **shadow space**，被呼叫的函式可以把參數暫存在那裡。
+
+平常用 `call` 呼叫時，編譯器會自己留。我們是用 `ret` 跳進 task 函式的，沒有人留，所以要在假的返回位址上面自己多擺 4 格。只擺 8 格的話，task 函式一用 shadow space，就會寫到 `top` 上面、這塊堆疊以外的 heap，弄壞別的資料。剛好沒用到就不會出事，所以直播時看不出來。
+
+多 4 格之後，`ret` 跳進 task 函式時 `rsp` 是 `top - 40`，除以 16 餘 8，跟用 `call` 進到函式時一樣，對齊也沒問題。
 
 `spawn` 的前兩行有點繞，拆開來看：
 
