@@ -44,5 +44,6 @@ export const SCHEDULE = [
   { id: 'v949',      startsAt: '2026-12-01T23:30:00+08:00', durationMinutes: 120, title: '動手做作業系統 BlueBolt OS #4',             platforms: ['YouTube', 'Twitch'], tags: ['code'], url: 'https://yutaii.run/v/949' },
   { id: 'v950',      startsAt: '2026-12-05T23:30:00+08:00', durationMinutes: 90,  title: '索尼克賽車 交叉世界 #76',                    platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/950' },
   { id: 'v951',      startsAt: '2026-12-07T23:00:00+08:00', durationMinutes: 90,  title: '彩地雷 Color Sweeper #2',                    platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/951' },
-  { id: 'v952',      startsAt: '2026-12-08T23:30:00+08:00', durationMinutes: 120, title: '動手做作業系統 BlueBolt OS #5',             platforms: ['YouTube', 'Twitch'], tags: ['code'], url: 'https://yutaii.run/v/952' }
+  { id: 'v952',      startsAt: '2026-12-08T23:30:00+08:00', durationMinutes: 120, title: '動手做作業系統 BlueBolt OS #5',             platforms: ['YouTube', 'Twitch'], tags: ['code'], url: 'https://yutaii.run/v/952' },
+  { id: 'v953',      startsAt: '2026-12-12T23:30:00+08:00', durationMinutes: 90,  title: '索尼克賽車 交叉世界 #77',                    platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/953' }
 ];
