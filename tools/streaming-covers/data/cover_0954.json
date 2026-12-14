@@ -1,0 +1,15 @@
+{
+  "vol": 954,
+  "card": "hud",
+  "types": [
+    "game"
+  ],
+  "title": "英勇紋章",
+  "sub": "Emblem of Valor",
+  "date": "2026.12.14",
+  "weekday": "MON",
+  "time": "23:30",
+  "frameSrc": "assets/954.webp",
+  "heroSrc": "assets/vtuber-h04-b01-1.webp",
+  "vtuberLogoSrc": "assets/vtuber-logo.png"
+}
