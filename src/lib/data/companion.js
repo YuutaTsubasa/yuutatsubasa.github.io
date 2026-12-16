@@ -3,9 +3,11 @@
 // 可以選的化身。url 是網頁用的輕量版 VRM（原檔太大，不放網站）。
 // 新造型的輕量版做好後加在這裡即可。
 // scale：坐在椅子上的縮放（預設 SEAT.scale）；H05 是成人體型，軀幹比 H04 長約 1.3 倍，縮小一點才不會比椅子還大
-// group：造型面板分成正太版、青年版兩欄（使用者 2026-11-26：這樣比較好找）；label 是欄裡的名稱，name 是完整名稱
+// H06 是 H05 身體配 H07 頭（臉拉長 1.18 倍），體型跟 H05 一樣，所以縮放也用 2.1
+// group：造型面板依年紀分成正太版、少年版、青年版三欄（使用者 2026-11-26：這樣比較好找；2026-12-16 加 H06 少年版）；label 是欄裡的名稱，name 是完整名稱
 export const COMPANION_MODEL_GROUPS = [
   { id: 'H04', label: '正太版' },
+  { id: 'H06', label: '少年版' },
   { id: 'H05', label: '青年版' }
 ];
 export const COMPANION_MODELS = [
@@ -14,7 +16,10 @@ export const COMPANION_MODELS = [
   { id: 'H04-B06', group: 'H04', label: '白盔', name: '正太白盔版', url: '/companion/models/H04-B06.vrm' },
   { id: 'H05-B01', group: 'H05', label: '盔甲', name: '青年盔甲版', url: '/companion/models/H05-B01.vrm', scale: 2.1 },
   { id: 'H05-B02', group: 'H05', label: '便服', name: '青年便服版', url: '/companion/models/H05-B02.vrm', scale: 2.1 },
-  { id: 'H05-B06', group: 'H05', label: '白盔', name: '青年白盔版', url: '/companion/models/H05-B06.vrm', scale: 2.1 }
+  { id: 'H05-B06', group: 'H05', label: '白盔', name: '青年白盔版', url: '/companion/models/H05-B06.vrm', scale: 2.1 },
+  { id: 'H06-B01', group: 'H06', label: '盔甲', name: '少年盔甲版', url: '/companion/models/H06-B01.vrm', scale: 2.1 },
+  { id: 'H06-B02', group: 'H06', label: '便服', name: '少年便服版', url: '/companion/models/H06-B02.vrm', scale: 2.1 },
+  { id: 'H06-B06', group: 'H06', label: '白盔', name: '少年白盔版', url: '/companion/models/H06-B06.vrm', scale: 2.1 }
 ];
 
 // 光線氛圍（使用者 2026-11-26 要的：比較冷、比較溫暖、比較銳利、黑白）。

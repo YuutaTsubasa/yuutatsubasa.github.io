@@ -706,7 +706,7 @@
   .todos input[type='checkbox'] { accent-color: #60a5fa; width: 16px; height: 16px; flex: none; }
   .x { background: none; border: 0; color: #bfdbfe; font-size: 18px; line-height: 1; }
   .note { margin: 0; font-size: 11px; color: #93c5fd; }
-  .groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .group h3 { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #bfdbfe; letter-spacing: .08em; }
   .group .models { grid-template-columns: 1fr; }
   .models { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
