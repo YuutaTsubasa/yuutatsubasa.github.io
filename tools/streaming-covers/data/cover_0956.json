@@ -1,0 +1,15 @@
+{
+  "vol": 956,
+  "card": "hud",
+  "types": [
+    "game"
+  ],
+  "title": "崩落之國",
+  "sub": "Where the Seeds Fall",
+  "date": "2026.12.21",
+  "weekday": "MON",
+  "time": "23:30",
+  "frameSrc": "assets/956.webp",
+  "heroSrc": "assets/vtuber-h04-b01-2.webp",
+  "vtuberLogoSrc": "assets/vtuber-logo.png"
+}
