@@ -48,5 +48,6 @@ export const SCHEDULE = [
   { id: 'v953',      startsAt: '2026-12-12T23:30:00+08:00', durationMinutes: 90,  title: '索尼克賽車 交叉世界 #77',                    platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/953' },
   { id: 'v954',      startsAt: '2026-12-14T23:30:00+08:00', durationMinutes: 90,  title: '英勇紋章 Emblem of Valor',                platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/954' },
   { id: 'v955',      startsAt: '2026-12-19T23:30:00+08:00', durationMinutes: 90,  title: '索尼克賽車 交叉世界 #78',                    platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/955' },
-  { id: 'v956',      startsAt: '2026-12-21T23:30:00+08:00', durationMinutes: 90,  title: '崩落之國 Where the Seeds Fall',                platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/956' }
+  { id: 'v956',      startsAt: '2026-12-21T23:30:00+08:00', durationMinutes: 90,  title: '崩落之國 Where the Seeds Fall',                platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/956' },
+  { id: 'v957',      startsAt: '2026-12-28T23:30:00+08:00', durationMinutes: 90,  title: '索尼克賽車 交叉世界 #79',                    platforms: ['YouTube', 'Twitch'], tags: ['game'], url: 'https://yutaii.run/v/957' }
 ];
